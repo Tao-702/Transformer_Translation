@@ -1,0 +1,4 @@
+# PyTorch 是必需依赖；Windows + NVIDIA GPU 建议先安装对应 CUDA 版本的 torch。
+torch>=2.1
+matplotlib>=3.5
+sacrebleu>=2.3
