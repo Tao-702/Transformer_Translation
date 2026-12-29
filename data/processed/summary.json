@@ -1,0 +1,13 @@
+{
+  "source_file": "D:\\Transformer_Translation\\data\\fra-eng\\fra.txt",
+  "max_pairs": 30000,
+  "max_length": 20,
+  "min_freq": 2,
+  "seed": 42,
+  "invalid_lines": 0,
+  "train_count": 24000,
+  "valid_count": 3000,
+  "test_count": 3000,
+  "src_vocab_size": 4138,
+  "tgt_vocab_size": 5988
+}
